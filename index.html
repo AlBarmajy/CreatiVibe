@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CreatiVibe</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg px-3 position-fixed w-100 navbar-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand me-5 text-red fs-25 ff-dela" href="#">CreatiVibe</a>
+
+            <!-- زرار التوجلر -->
+            <button class="navbar-toggler shadow-none" type="button" data-bs-toggle="offcanvas"
+                data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- offcanvas بديل collapse -->
+            <div class="offcanvas offcanvas-end bg-dark" tabindex="-1" id="offcanvasNavbar"
+                aria-labelledby="offcanvasNavbarLabel">
+                <div class="offcanvas-header">
+                    <h5 class="offcanvas-title text-white" id="offcanvasNavbarLabel">Menu</h5>
+                    <button type="button" class="btn-close btn-close-white shadow-none" data-bs-dismiss="offcanvas"
+                        aria-label="Close"></button>
+                </div>
+                <div class="offcanvas-body">
+                    <div class="navbar-nav d-flex align-items-center gap-3">
+                        <a class="nav-link text-white" aria-current="page" href="#about">About</a>
+                        <a class="nav-link text-white" href="#services">Services</a>
+                        <a class="nav-link text-white" href="#offers">Offers</a>
+                        <a class="nav-link text-white" href="#contact">Contact Us</a>
+                    </div>
+                    <div class="ms-auto d-lg-block d-none">
+                        <a class="btn bg-red text-black text-decoration-none" href="#offers">Join Us Today</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="pt-5 mb-5">
+        <div class="container mt-5 pt-5 pb-lg-0 pb-1">
+            <div class="box-content box-gradient p-3 rounded mb-5">
+                <p class="text-red ff-dela">Empowering creativity, connections, and driving success—step into a world
+                    where your
+                    ideas thrive.
+                </p>
+                <p class="text-white">At <span class="text-red">CREATIVIBE</span>, we provide not just a place to work,
+                    but a place to flourish. And innovation meets
+                    collaboration in a
+                    dynamic workspace designed for the modern professional.
+                </p>
+                <a class="btn bg-red text-decoration-none text-black mt-3" href="#offers">Join
+                    Us
+                    Today
+                </a>
+            </div>
+            <div class="advantages d-md-block d-none text-white text-center w-100">
+                <div class="row-cols-3 d-flex justify-content-lg-center gap-3 pb-5">
+                    <div class="col box-gradient rounded">
+                        <div class="content py-1 px-3">
+                            <img class="mb-3" src="assets/icons/Vector.svg" alt="">
+                            <p class="poppins-bold mb-3">Comprehensive Support</hp>
+                            <p>24/7 Access to the Heart of Collaboration</p>
+                        </div>
+                    </div>
+                    <div class="col box-gradient rounded">
+                        <div class="content py-1 px-3">
+                            <img class="mb-3" src="assets/icons/home-wifi.svg" alt="">
+                            <p class="poppins-bold mb-3">Speed Internet</p>
+                            <p>Flexible Membership Plans to Suit Your Needs</p>
+                        </div>
+                    </div>
+                    <div class="col box-gradient rounded">
+                        <div class="content py-1 px-3">
+                            <img class="mb-3" src="assets/icons/clipboard-tick.svg" alt="">
+                            <p class="poppins-bold mb-3">Membership</p>
+                            <p>Flexible Membership Plans to Suit Your Needs</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="statement mb-5">
+        <p class="text-statement text-center m-auto px-3 poppins-bold text-red" style="font-size: 22px;">From dedicated
+            desks to
+            private offices, find the space that fits your work style.</p>
+    </div>
+
+    <div class="mempership-section bg-section py-5" id="offers">
+        <div class="container">
+            <h3 class="poppins-extrabold text-red text-center">Membership Plans</h3>
+            <p class="text-mempership m-auto text-center mb-4" style="font-size: 20px;">Access to a shared workspace
+                where members
+                can
+                choose any available desk.</p>
+            <div class="row g-3">
+                <div class="col-lg-4 col-md-6">
+                    <div class="rounded bg-white px-3 h-100 pt-2">
+                        <p class="poppins-semibold text-center">Hot Desk Membership</p>
+                        <p class="text-center fs-12 muted-color">
+                            Access to a shared workspace where members can choose any available desk.
+                        </p>
+                        <p class="fs-12 py-4"><img class="me-2" src="assets/icons/ant-design_field-time-outlined.svg"
+                                alt="">
+                            Access Hours:<span class="text-red">Monday to Friday,9 AM - 5 PM.</span>
+                        </p>
+                        <p class="fs-12 muted-color">
+                            <span class="check-color me-2">
+                                <i class="fa-solid fa-check"></i>
+                            </span>
+                            High-speed Wi-Fi.
+                        </p>
+                        <p class="fs-12 muted-color">
+                            <span class="check-color me-2">
+                                <i class="fa-solid fa-check"></i>
+                            </span>
+                            Access to communalareas(kitchen, lounge).
+                        </p>
+                        <p class="fs-12 muted-color">
+                            <span class="check-color me-2">
+                                <i class="fa-solid fa-check"></i>
+                            </span>
+                            Printing andcopyingservices.
+                        </p>
+                        <p class="fs-12 muted-color">
+                            <span class="check-color me-2">
+                                <i class="fa-solid fa-check"></i>
+                            </span>
+                            Networking eventsandworkshops.
+                        </p>
+                        <p class="text-red text-center pt-4">
+                            Price: $200/<span class="text-black fs-12">month.</span>
+                        </p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="rounded bg-white px-3 h-100 pt-2">
+                        <p class="poppins-semibold text-center">Dedicated Desk Membership</p>
+                        <p class="text-center fs-12 muted-color">
+                            A personal desk in a shared office space reserved for themember.
+                        </p>
+                        <p class="fs-12 py-4">
+                            <img class="me-2" src="assets/icons/ant-design_field-time-outlined.svg" alt="">
+                            Access Hours:<span class="text-red">24/7 access.</span>
+                        </p>
+                        <p class="fs-12 muted-color">
+                            <span class="check-color me-2">
+                                <i class="fa-solid fa-check"></i>
+                            </span>
+                            High-speed Wi-Fi.
+                        </p>
+                        <p class="fs-12 muted-color">
+                            <span class="check-color me-2">
+                                <i class="fa-solid fa-check"></i>
+                            </span>
+                            Personal storage and space for your belongings.
+                        </p>
+                        <p class="fs-12 muted-color">
+                            <span class="check-color me-2">
+                                <i class="fa-solid fa-check"></i>
+                            </span>
+                            Access to meeting rooms (limited hours).
+                        </p>
+                        <p class="fs-12 muted-color">
+                            <span class="check-color me-2">
+                                <i class="fa-solid fa-check"></i>
+                            </span>
+                            Invitations to exclusive member events.
+                        </p>
+                        <p class="text-red text-center pt-4">
+                            Price: $350/<span class="text-black fs-12">month.</span>
+                        </p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="rounded bg-white px-3 h-100 pt-2">
+                        <p class="poppins-semibold text-center">Corporate Membership</p>
+                        <p class="text-center fs-12 muted-color">
+                            Tailored for businesses that want to provide coworking access to multiple employees.
+                        </p>
+                        <p class="fs-12 py-4"><img class="me-2" src="assets/icons/ant-design_field-time-outlined.svg"
+                                alt="">
+                            Access Hours:
+                            <span class="text-red">24/7 access.</span>
+                        </p>
+                        <p class="fs-12 muted-color">
+                            <span class="check-color me-2">
+                                <i class="fa-solid fa-check"></i>
+                            </span>
+                            Dedicated account manager.
+                        </p>
+                        <p class="fs-12 muted-color">
+                            <span class="check-color me-2">
+                                <i class="fa-solid fa-check"></i>
+                            </span>
+                            Access to communal areas (kitchen, lounge).
+                        </p>
+                        <p class="fs-12 muted-color">
+                            <span class="check-color me-2">
+                                <i class="fa-solid fa-check"></i>
+                            </span>
+                            Flexible desk arrangements.
+                        </p>
+                        <p class="fs-12 muted-color">
+                            <span class="check-color me-2">
+                                <i class="fa-solid fa-check"></i>
+                            </span>
+                            Access to meeting rooms and event spaces.
+                        </p>
+                        <p class="text-red text-center pt-4">
+                            Price: $1200/<span class="text-black fs-12">month.</span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="gallery-section bg-section w-100 h-100 py-5">
+        <div class="container-fluid">
+            <p class="ff-dela fs-25 text-red text-center mb-5">Gallery</p>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <img class="img-fluid w-100 h-100" src="assets/img/gallery-img1.jpg" alt="">
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <img class="img-fluid w-100 h-100" src="assets/img/gallery-img2.jpg" alt="">
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <img class="img-fluid w-100 h-100" src="assets/img/gallery-img3.jpg" alt="">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="about py-5" id="about">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-6">
+                    <div class="two-layers d-flex justify-lg-content-start justify-content-center">
+                        <div class="color-layer rounded"></div>
+                        <div class="img-layer">
+                            <img class="rounded" src="assets/img/about-img.jpg" alt="">
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="about-content ps-5 h-100">
+                        <p class="ff-dela text-red fs-25 mb-4">About Us</p>
+                        <section class="py-2">
+                            <h5 class="poppins-bold">Mission Statement:</h5>
+                            <p>
+                                Norem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit
+                                interdum, ac aliquet odio mattis.
+                            </p>
+                        </section>
+                        <section class="py-2">
+                            <h5 class="poppins-bold">Story/Background:</h5>
+                            <p>
+                                Jorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit
+                                interdum, ac aliquet odio mattis.
+                            </p>
+                        </section>
+                        <section class="py-2">
+                            <h5 class="poppins-bold">Our Team:</h5>
+                            <p>
+                                Jorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit
+                                interdum, ac aliquet odio mattis.
+                            </p>
+                        </section>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="review-section py-5">
+        <div class="container">
+            <p class="ff-dela fs-25 text-red text-center mb-5">Our Client’s Reviews</p>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="customer-review py-3 px-3 rounded">
+                        <h5>Yasmin Harry</h5>
+                        <div class="stars star-color py-1">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p>
+                            Norem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit
+                            interdum, ac aliquet odio mattis.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="customer-review py-3 px-3 rounded">
+                        <h5>Hassan M.Ahmed</h5>
+                        <div class="stars star-color py-1">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p>
+                            Norem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit
+                            interdum, ac aliquet odio mattis.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="customer-review py-3 px-3 rounded">
+                        <h5>Zeina Osama</h5>
+                        <div class="stars star-color py-1">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p>
+                            Norem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit
+                            interdum, ac aliquet odio mattis.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="py-5 bg-section" id="contact">
+        <div class="container">
+            <div class="row gx-5 gy-4 align-items-center justify-content-evenly">
+                <div class="col-lg-3">
+                    <h5>Address</h5>
+                    <p>158 Green Terrace,Cairo, Egypt</p>
+                </div>
+                <div class="col-lg-3 text-lg-center">
+                    <p class="ff-dela fs-25 text-red pe-0 pe-lg-5">CreatiVibe</p>
+                    <div class="stars star-color mb-4 pe-0 pe-lg-5">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <div class="social-icons d-flex gap-3 justify-content-lg-center mb-lg-0 mb-4 pe-0 pe-lg-5">
+                        <a href="" class="social-icon-color"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="" class="social-icon-color"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="" class="social-icon-color"><i class="fa-brands fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-3">
+                    <h5>Contact Us</h5>
+                    <p>T. 01174548355</p>
+                    <p>M. contact@Creativibe.com</p>
+                </div>
+            </div>
+    </footer>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</body>
+
+</html>
